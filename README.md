@@ -254,30 +254,6 @@ Update `config/developer.json` with the student's own details before generating 
 
 Only include an email address that the developer is comfortable publishing. Never store passwords, API keys or private credentials in this file or in the public repository.
 
-## GitHub submission
-
-Create a **public** GitHub repository named `python-smart-life-planner`. Review `.gitignore` before pushing. Do not publish private financial records or unnecessary generated personal reports. Keep the sample destination data, source code, tests, configuration template, `requirements.txt`, README and SVG asset.
-
-Suggested meaningful commit sequence:
-
-```bash
-git add models/ data/destinations.json
-git commit -m "Add core data models and destination dataset"
-
-git add services/ utils/
-git commit -m "Implement trip planning and budget services"
-
-git add pdf/ main.py requirements.txt config/
-git commit -m "Add application menus and PDF reporting"
-
-git add tests/
-git commit -m "Add automated unit and boundary tests"
-
-git add README.md assets/ web/ .gitignore examples/
-git commit -m "Document project and add optional browser UI"
-```
-
-Then push the commits to the public repository and submit the repository URL through the LMS. Creating the remote repository, pushing commits and LMS submission must be completed by the student in their own GitHub/LMS account.
 
 ## Developer
 
