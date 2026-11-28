@@ -3,6 +3,7 @@
 </p>
 
 <h1 align="center">Smart Life Planner</h1>
+<h1 align="center">[Smart Life Planner](https://waqarfaridkhan.github.io/python-smart-life-planner/demo.html)</h1>
 <p align="center"><strong>Plan smarter trips. Manage money with clarity.</strong></p>
 <p align="center">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
