@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Murree",
+    "region": "Punjab",
+    "category": "Mountains",
+    "transport": 2500,
+    "room": 4500,
+    "food": 1500,
+    "activities": 1000,
+    "misc": 500,
+    "capacity": 2,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Guesthouse",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Nathiagali",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Mountains",
+    "transport": 3500,
+    "room": 5000,
+    "food": 1600,
+    "activities": 1000,
+    "misc": 500,
+    "capacity": 2,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Guesthouse",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Swat",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Mountains",
+    "transport": 5000,
+    "room": 5000,
+    "food": 1500,
+    "activities": 1200,
+    "misc": 500,
+    "capacity": 2,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Guesthouse",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Kalam",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Mountains",
+    "transport": 6500,
+    "room": 5500,
+    "food": 1600,
+    "activities": 1500,
+    "misc": 500,
+    "capacity": 2,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Guesthouse",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Hunza",
+    "region": "Gilgit-Baltistan",
+    "category": "Mountains",
+    "transport": 10000,
+    "room": 6500,
+    "food": 2000,
+    "activities": 2000,
+    "misc": 500,
+    "capacity": 2,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Guesthouse",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Skardu",
+    "region": "Gilgit-Baltistan",
+    "category": "Lakes & Nature",
+    "transport": 12000,
+    "room": 7000,
+    "food": 2000,
+    "activities": 2500,
+    "misc": 500,
+    "capacity": 2,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Guesthouse",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Naran",
+    "region": "Khyber Pakhtunkhwa",
+    "category": "Lakes & Nature",
+    "transport": 7000,
+    "room": 6000,
+    "food": 1800,
+    "activities": 1500,
+    "misc": 500,
+    "capacity": 2,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Guesthouse",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Lahore",
+    "region": "Punjab",
+    "category": "Historical Places",
+    "transport": 2500,
+    "room": 4000,
+    "food": 1400,
+    "activities": 1000,
+    "misc": 500,
+    "capacity": 2,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Guesthouse",
+      "Hotel",
+      "Resort"
+    ]
+  },
+  {
+    "name": "Islamabad",
+    "region": "Islamabad Capital Territory",
+    "category": "Historical Places",
+    "transport": 3000,
+    "room": 5000,
+    "food": 1500,
+    "activities": 1000,
+    "misc": 500,
+    "capacity": 2,
+    "travel_categories": [
+      "Budget",
+      "Standard",
+      "Premium"
+    ],
+    "transport_options": [
+      "Bus",
+      "Car",
+      "Flight"
+    ],
+    "accommodation_options": [
+      "Guesthouse",
+      "Hotel",
+      "Resort"
+    ]
+  }
+]
