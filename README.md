@@ -81,21 +81,23 @@ The following diagrams describe the implemented Python application. The user is 
 
 ### System overview
 
-![System use case diagram](assets/use-case-overview.svg)
+![System use case diagram](assets/use-case-overview.png)
 
 ### Pakistan Trip Planner
 
-![Trip planner use case diagram](assets/use-case-trip.svg)
+![Trip planner use case diagram](assets/use-case-trip.png)
 
 ### Monthly Budget Manager
 
-![Monthly budget use case diagram](assets/use-case-budget.svg)
+![Monthly budget use case diagram](assets/use-case-budget.png)
+
+The infographic diagrams are rendered as high-resolution PNG images for consistent GitHub display. Editable SVG originals are included in `assets/`.
 
 ## Application workflows
 
-![Trip decision workflow](assets/trip-workflow.svg)
+![Trip decision workflow](assets/trip-workflow.png)
 
-![Monthly finance workflow](assets/budget-workflow.svg)
+![Monthly finance workflow](assets/budget-workflow.png)
 
 ### Trip workflow
 
@@ -135,7 +137,7 @@ Feasibility is classified as **Within Budget**, **Exactly Within Budget**, or **
 
 ## Architecture and Python concepts
 
-![Application architecture](assets/architecture.svg)
+![Application architecture](assets/architecture.png)
 
 The project separates data models, business services, validation, persistence, PDF generation and the command-line interface.
 
@@ -171,7 +173,7 @@ The application is menu-driven and continues until the user selects Exit. To run
 
 ## Automated testing
 
-![79 collected, 79 passed, 0 failed](assets/test-summary.svg)
+![79 collected, 79 passed, 0 failed](assets/test-summary.png)
 
 Testing uses **pytest** and exercises application logic rather than reproducing calculations inside the tests.
 
