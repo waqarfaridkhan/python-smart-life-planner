@@ -1,0 +1,84 @@
+........................................................................ [ 91%]
+.......                                                                  [100%]
+79 passed in 0.26s
+
+Collected cases:
+tests/test_budget_manager.py::test_expenses
+tests/test_budget_manager.py::test_custom
+tests/test_budget_manager.py::test_ids
+tests/test_budget_manager.py::test_invalid_budget[0]
+tests/test_budget_manager.py::test_invalid_budget[-1]
+tests/test_budget_manager.py::test_invalid_budget[abc]
+tests/test_case_insensitive.py::test_trip_case[murree-budget-bus-guesthouse-mountains]
+tests/test_case_insensitive.py::test_trip_case[MURREE-BUDGET-BUS-GUESTHOUSE-MOUNTAINS]
+tests/test_case_insensitive.py::test_trip_case[ Murree - BuDgEt - bUs - GuestHouse - Mountains ]
+tests/test_case_insensitive.py::test_budget_type_case[home & kitchen]
+tests/test_case_insensitive.py::test_budget_type_case[HOME & KITCHEN]
+tests/test_case_insensitive.py::test_budget_type_case[ Home & Kitchen ]
+tests/test_case_insensitive.py::test_category_case
+tests/test_data_manager.py::test_storage
+tests/test_data_manager.py::test_corruption[]
+tests/test_data_manager.py::test_corruption[{broken]
+tests/test_data_manager.py::test_corruption[{}]
+tests/test_feasibility_checker.py::test_boundary[37949-Over Budget]
+tests/test_feasibility_checker.py::test_boundary[37950-Exactly Within Budget]
+tests/test_feasibility_checker.py::test_boundary[37951-Within Budget]
+tests/test_feasibility_checker.py::test_boundary[34500-Over Budget]
+tests/test_pdf_generator.py::test_trip_pdf
+tests/test_pdf_generator.py::test_budget_pdf
+tests/test_trip_calculator.py::test_costs
+tests/test_trip_calculator.py::test_zero_nights
+tests/test_trip_optimizer.py::test_alternatives
+tests/test_trip_optimizer.py::test_no_match
+tests/test_trip_planner.py::test_confirm_cancel
+tests/test_trip_planner.py::test_invalid[kw0]
+tests/test_trip_planner.py::test_invalid[kw1]
+tests/test_trip_planner.py::test_invalid[kw2]
+tests/test_trip_planner.py::test_invalid[kw3]
+tests/test_trip_planner.py::test_invalid[kw4]
+tests/test_trip_planner.py::test_invalid[kw5]
+tests/test_trip_planner.py::test_destination
+tests/test_validation_file_boundaries.py::test_invalid_developer_field[None-developer_name]
+tests/test_validation_file_boundaries.py::test_invalid_developer_field[None-github_username]
+tests/test_validation_file_boundaries.py::test_invalid_developer_field[None-email]
+tests/test_validation_file_boundaries.py::test_invalid_developer_field[-developer_name]
+tests/test_validation_file_boundaries.py::test_invalid_developer_field[-github_username]
+tests/test_validation_file_boundaries.py::test_invalid_developer_field[-email]
+tests/test_validation_file_boundaries.py::test_invalid_developer_field[   -developer_name]
+tests/test_validation_file_boundaries.py::test_invalid_developer_field[   -github_username]
+tests/test_validation_file_boundaries.py::test_invalid_developer_field[   -email]
+tests/test_validation_file_boundaries.py::test_missing_developer_field[developer_name]
+tests/test_validation_file_boundaries.py::test_missing_developer_field[github_username]
+tests/test_validation_file_boundaries.py::test_missing_developer_field[email]
+tests/test_validation_file_boundaries.py::test_valid_developer_configuration
+tests/test_validation_file_boundaries.py::test_invalid_traveller_integer[]
+tests/test_validation_file_boundaries.py::test_invalid_traveller_integer[abc]
+tests/test_validation_file_boundaries.py::test_invalid_traveller_integer[-1]
+tests/test_validation_file_boundaries.py::test_invalid_traveller_integer[0]
+tests/test_validation_file_boundaries.py::test_invalid_traveller_integer[51]
+tests/test_validation_file_boundaries.py::test_invalid_traveller_integer[1.5]
+tests/test_validation_file_boundaries.py::test_missing_or_invalid_config_blocks_pdf[None]
+tests/test_validation_file_boundaries.py::test_missing_or_invalid_config_blocks_pdf[]
+tests/test_validation_file_boundaries.py::test_missing_or_invalid_config_blocks_pdf[{}]
+tests/test_validation_file_boundaries.py::test_missing_or_invalid_config_blocks_pdf[{broken]
+tests/test_validation_file_boundaries.py::test_missing_reports_directory_created
+tests/test_validation_file_boundaries.py::test_corrupt_saved_trip_does_not_replace_draft[None]
+tests/test_validation_file_boundaries.py::test_corrupt_saved_trip_does_not_replace_draft[record1]
+tests/test_validation_file_boundaries.py::test_corrupt_saved_trip_does_not_replace_draft[record2]
+tests/test_validation_file_boundaries.py::test_corrupt_saved_trip_does_not_replace_draft[record3]
+tests/test_validation_file_boundaries.py::test_corrupt_saved_trip_does_not_replace_draft[record4]
+tests/test_validation_file_boundaries.py::test_corrupt_saved_trip_does_not_replace_draft[bad]
+tests/test_validation_file_boundaries.py::test_invalid_complete_saved_trip[changes0]
+tests/test_validation_file_boundaries.py::test_invalid_complete_saved_trip[changes1]
+tests/test_validation_file_boundaries.py::test_invalid_complete_saved_trip[changes2]
+tests/test_validation_file_boundaries.py::test_invalid_complete_saved_trip[changes3]
+tests/test_validation_file_boundaries.py::test_saved_trip_roundtrip
+tests/test_validation_file_boundaries.py::test_corrupt_trip_file[]
+tests/test_validation_file_boundaries.py::test_corrupt_trip_file[{broken]
+tests/test_validation_file_boundaries.py::test_corrupt_trip_file[{}]
+tests/test_validators.py::test_money[]
+tests/test_validators.py::test_money[abc]
+tests/test_validators.py::test_money[-1]
+tests/test_validators.py::test_money[NaN]
+tests/test_validators.py::test_money[Infinity]
+tests/test_validators.py::test_email
